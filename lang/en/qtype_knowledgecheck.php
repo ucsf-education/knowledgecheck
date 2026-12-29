@@ -21,6 +21,7 @@
  * @copyright  (c) The Regents of the University of California
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
+
 $string['answerno'] = 'Answer {$a}';
 $string['pleaseenterananswer'] = 'Please enter an answer.';
 $string['pluginname'] = 'Knowledge Check';
